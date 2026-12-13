@@ -1,2 +1,1 @@
-# ahopfiles
-all the art and files that were included in a handful of pong
+please note that this was made in Scratch. I really hope it was allowed for it's the only programming language i actually really know a lot of. the scratch file was too big to put on the repo, so i put it on the itch.io page
